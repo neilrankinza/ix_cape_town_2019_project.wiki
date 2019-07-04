@@ -17,3 +17,15 @@ Data is collected at a 'baseline' where people are aksed about their current cir
 People are then contacted periodically (at about 4 monthly intervals) and asked about their current labour market status.
 
 There are 83,270 observations in the training data set (which is a csv file in this repo).
+
+# Deliverables:
+A model for each of the sub-questions in part 1 above.
+A presentation of 10 pages broken down as follows:
+- 1 page cover page;
+- 2 pages background including some key parts of what you did;
+- 3 pages on your models;
+- 3 pages on insights;
+- 1 page on suggestions for the organisation.
+An accompanying report in html/word which provides more explanation (not to exceed 10 pages).
+
+Deliverables are due by 8 am (SAST) on the 25th July 2019.
