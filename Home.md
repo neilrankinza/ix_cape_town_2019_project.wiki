@@ -1,0 +1,19 @@
+Welcome to the ix_cape_town_2019_project wiki!
+
+Here is where we can work together to document the project and the data.
+
+# Project scope:
+1. Build a machine learning model to:
+- Predict who is likely to be in work (in survey 1) so that they can intervene at ‘baseline’
+- Predict who is likely to work for more than 6 months
+
+2. Produce insights which might help the organisation think about interventions
+ 
+# Data:
+A longitudinal dataset (for at least some individuals).
+
+Data is collected at a 'baseline' where people are aksed about their current circumstances and do some tests.
+
+People are then contacted periodically (at about 4 monthly intervals) and asked about their current labour market status.
+
+There are 83,270 observations in the training data set (which is a csv file in this repo).
