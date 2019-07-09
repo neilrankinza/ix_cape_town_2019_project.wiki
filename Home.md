@@ -61,4 +61,4 @@ These variables are:
 - `survey_num` (the number of the survey after the 'baseline' - i.e. `survey_num==1` would be the first survey after baseline).
 - `working` (whether a person is working or not at the time of the survey).
 - `job_start_date` (when the person started the job).
-
+- `job_leave_date` (the date they left their last job - sometimes it is entered as the current date if they are still working).
