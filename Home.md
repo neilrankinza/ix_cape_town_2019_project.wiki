@@ -62,3 +62,6 @@ These variables are:
 - `working` (whether a person is working or not at the time of the survey).
 - `job_start_date` (when the person started the job).
 - `job_leave_date` (the date they left their last job - sometimes it is entered as the current date if they are still working).
+- `company_size` (the size of the company someone is working at).
+- `monthly_pay` (the monthly pay range if someone is working).
+ 
