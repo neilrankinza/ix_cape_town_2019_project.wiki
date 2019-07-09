@@ -65,3 +65,5 @@ These variables are:
 - `company_size` (the size of the company someone is working at).
 - `monthly_pay` (the monthly pay range if someone is working).
  
+## NB
+The questions used to collect the data and some of the ranges have changed over time. You might need to 'clean' the data to reflect this.
