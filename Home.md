@@ -56,4 +56,9 @@ There is data from five separate tests (each in a separate csv file). These are:
 ## Data collected from follow-up surveys
 People are then contacted periodically (at about 4 monthly intervals) and asked about their current labour market status.
 
+These variables are:
+- `survey_date_month` (month and year survey takes place).
+- `survey_num` (the number of the survey after the 'baseline' - i.e. `survey_num==1` would be the first survey after baseline).
+- `working` (whether a person is working or not at the time of the survey).
+- `job_start_date` (when the person started the job).
 
