@@ -36,3 +36,19 @@ People are then contacted periodically (at about 4 monthly intervals) and asked 
 
 There are 83,270 observations in the training data set (which is a csv file in this repo).
 
+## Data collected at 'baseline
+- `gender` (male or female, extracted from the SA ID number. People without a South African ID number will most likely be `NA` since the scripts to parse the number will fail).
+- `dob` (date of birth, anonimised to the first of the month).
+- `province` (where the respondent was living at time of registration).
+- `volunteer` (whether the person did any volunteering currently or in the past).
+- `leadershiprole` (whether the person has had any leadership role, for example in the church, or on a sports team).
+- `peoplelive` (how many people live together in the household, excludes the respondent).
+- `peoplelive_15plus` (how many of these people are 15 years or older).
+- `numchildren` (number of children the person has).
+- `numearnincome` (number of people who earn income in the household).
+- `anygrant` (whether the household receives any social grants like the child support grant, disability grant or old age pension. South African households are often multiple generations and so young people can be living with their grandparents who receive a state pension).
+- `anyhhincome` (whether the household receives any income).
+- `financial_situation_now` (how the person perceives their current financial situation).
+- `financial_situation_5years` (what the person thinks their financial situation will be like in 5 years' time).
+- `givemoney_yes` (whether they give money to other people, like their family).  
+
