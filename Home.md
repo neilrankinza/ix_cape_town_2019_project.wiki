@@ -5,21 +5,23 @@ Here is where we can work together to document the project and the data.
 # Project scope:
 1. Build a machine learning model to:
 - Predict who is likely to be in work (in survey 1) so that they can intervene at ‘baseline’
-- Predict who is likely to work for more than 6 months
+- Predict who is likely to work for more than 6 months (this is an extension and is optional)
 
 2. Produce insights which might help the organisation think about interventions
 
 # Deliverables:
 A model for each of the sub-questions in part 1 above.
-A presentation of 10 pages broken down as follows:
+A presentation of a maximum of 10 pages broken down as follows:
 - 1 page cover page;
-- 2 pages background including some key parts of what you did;
-- 3 pages on your models;
-- 3 pages on insights;
-- 1 page on suggestions for the organisation.
-An accompanying report in html/word which provides more explanation (not to exceed 10 pages).
+- max 2 pages background including some key parts of what you did;
+- max 3 pages on your models;
+- max 3 pages on insights;
+- 1 page on suggestions for the organisation (which can include insights into things that did not work).
+~~An accompanying report in html/word which provides more explanation (not to exceed 10 pages).~~ (no longer required)
 
-Deliverables are due by 8 am (SAST) on the 25th July 2019.
+
+
+Deliverables are due by 8 am (SAST) on the ~~25th~~ 29th July 2019.
  
 # Data:
 A longitudinal dataset (for at least some individuals).
