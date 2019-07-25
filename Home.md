@@ -22,6 +22,16 @@ A presentation of a maximum of 10 pages broken down as follows:
 
 
 Deliverables are due by 8 am (SAST) on the ~~25th~~ 29th July 2019.
+
+# Assessment:
+The project will be assessed on:
+- Whether you've produced a workable model (even if it is simple)
+    + This includes accessible and executable code
+- The value of insight for the business
+    + This might include suggestions for future work, additions to the survey, operational suggestions, things you've tried and have not worked (so that others don't go down the same dead-ends)
+    + Visualisations of the data and insights can be very helpful here
+- The process you've followed in the project (including the thought you've put into the analysis and model)
+
  
 # Data:
 A longitudinal dataset (for at least some individuals).
